@@ -1,11 +1,11 @@
 {
-  "last_update_utc": "2026-12-03T21:40:28+00:00",
-  "data_as_of": "2026-12-03",
+  "last_update_utc": "2026-12-05T03:43:31+00:00",
+  "data_as_of": "2026-12-04",
   "first_return_date": "2000-01-04",
-  "last_refit_date": "2026-11-19",
+  "last_refit_date": "2026-12-04",
   "price_anchor": {
-    "date": "2026-12-03",
-    "close": 739.1799926757812
+    "date": "2026-12-04",
+    "close": 728.0800170898438
   },
   "settings": {
     "ticker": "SPY",
@@ -45,43 +45,43 @@
   "metrics_note": "Daily log returns; Sharpe = annualised mean / annualised std with a 0% risk-free rate.",
   "metrics": {
     "buy_and_hold": {
-      "sharpe": 0.5419170438877817,
-      "ann_vol": 0.18944468930743263,
-      "total_return": 8.395773861683987,
-      "cagr": 0.10796540878433336,
+      "sharpe": 0.538125124666921,
+      "ann_vol": 0.18945665862982472,
+      "total_return": 8.254681216443212,
+      "cagr": 0.10718434238331098,
       "max_drawdown": -0.5518944928496037,
       "switches": 0,
       "pct_invested": 1.0
     },
     "strategy_gross": {
-      "sharpe": 0.7512413968916983,
-      "ann_vol": 0.1241628695758468,
+      "sharpe": 0.751172958572871,
+      "ann_vol": 0.12415160475745331,
       "total_return": 6.655480885165811,
-      "cagr": 0.09762742304726002,
+      "cagr": 0.09761461366940671,
       "max_drawdown": -0.28506978298441843,
       "switches": 52,
-      "pct_invested": 0.8310601927623205
+      "pct_invested": 0.8309090909090909
     },
     "strategy_net": {
-      "sharpe": 0.7416313089376796,
-      "ann_vol": 0.1241647960908947,
+      "sharpe": 0.7415637499394766,
+      "ann_vol": 0.12415353045503591,
       "total_return": 6.458955154712779,
-      "cagr": 0.09632181930295824,
+      "cagr": 0.09630918863086135,
       "max_drawdown": -0.28934758757641177,
       "switches": 52,
-      "pct_invested": 0.8310601927623205
+      "pct_invested": 0.8309090909090909
     }
   },
   "evaluation": {
     "start": "2005-01-26",
-    "end": "2026-12-03",
-    "days": 5499
+    "end": "2026-12-04",
+    "days": 5500
   },
   "nber": {
     "recession_days": 420,
-    "non_recession_days": 5080,
+    "non_recession_days": 5081,
     "pct_recession_days_stressed": 0.7785714285714286,
-    "pct_non_recession_days_stressed": 0.1187007874015748,
+    "pct_non_recession_days_stressed": 0.1188742373548514,
     "per_recession": [
       {
         "recession": "2008-01 to 2009-06",
@@ -96,11 +96,11 @@
     ]
   },
   "convergence": {
-    "refits": 550,
+    "refits": 551,
     "failed_refits": 0,
     "failed_seed_fits": 0,
     "hit_max_iter": 0,
     "with_nonmonotonic_warnings": 0,
-    "best_seed_not_42": 438
+    "best_seed_not_42": 439
   }
 }
