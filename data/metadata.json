@@ -1,11 +1,11 @@
 {
-  "last_update_utc": "2026-12-17T02:38:08+00:00",
-  "data_as_of": "2026-12-16",
+  "last_update_utc": "2026-12-19T01:29:19+00:00",
+  "data_as_of": "2026-12-17",
   "first_return_date": "2000-01-04",
   "last_refit_date": "2026-12-04",
   "price_anchor": {
-    "date": "2026-12-16",
-    "close": 696.1500244140625
+    "date": "2026-12-17",
+    "close": 719.1400146484375
   },
   "settings": {
     "ticker": "SPY",
@@ -45,43 +45,43 @@
   "metrics_note": "Daily log returns; Sharpe = annualised mean / annualised std with a 0% risk-free rate.",
   "metrics": {
     "buy_and_hold": {
-      "sharpe": 0.5264096030967983,
-      "ann_vol": 0.18949415593564223,
-      "total_return": 7.848816618429865,
-      "cagr": 0.10474914707922012,
+      "sharpe": 0.5338555268647095,
+      "ann_vol": 0.18960125452233936,
+      "total_return": 8.141044156329766,
+      "cagr": 0.10637640206635424,
       "max_drawdown": -0.5518944928496037,
       "switches": 0,
       "pct_invested": 1.0
     },
     "strategy_gross": {
-      "sharpe": 0.7506261245385051,
-      "ann_vol": 0.12406159645040755,
+      "sharpe": 0.7505578542212977,
+      "ann_vol": 0.12405035917123483,
       "total_return": 6.655480885165811,
-      "cagr": 0.09746116272850447,
+      "cagr": 0.09744839690961937,
       "max_drawdown": -0.28506978298441843,
       "switches": 52,
-      "pct_invested": 0.8297022512708787
+      "pct_invested": 0.8295516427663823
     },
     "strategy_net": {
-      "sharpe": 0.7410239417916867,
-      "ann_vol": 0.12406351562258522,
+      "sharpe": 0.7409565486271509,
+      "ann_vol": 0.1240522775295227,
       "total_return": 6.458955154712779,
-      "cagr": 0.09615787836307699,
+      "cagr": 0.09614529061788946,
       "max_drawdown": -0.28934758757641177,
       "switches": 52,
-      "pct_invested": 0.8297022512708787
+      "pct_invested": 0.8295516427663823
     }
   },
   "evaluation": {
     "start": "2005-01-26",
-    "end": "2026-12-16",
-    "days": 5508
+    "end": "2026-12-17",
+    "days": 5509
   },
   "nber": {
     "recession_days": 420,
-    "non_recession_days": 5089,
+    "non_recession_days": 5090,
     "pct_recession_days_stressed": 0.7785714285714286,
-    "pct_non_recession_days_stressed": 0.1202593829829043,
+    "pct_non_recession_days_stressed": 0.12043222003929273,
     "per_recession": [
       {
         "recession": "2008-01 to 2009-06",
