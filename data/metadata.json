@@ -1,11 +1,11 @@
 {
-  "last_update_utc": "2026-12-22T03:25:25+00:00",
-  "data_as_of": "2026-12-21",
+  "last_update_utc": "2026-12-24T02:50:33+00:00",
+  "data_as_of": "2026-12-23",
   "first_return_date": "2000-01-04",
   "last_refit_date": "2026-12-18",
   "price_anchor": {
-    "date": "2026-12-21",
-    "close": 731.47998046875
+    "date": "2026-12-23",
+    "close": 734.4400024414062
   },
   "settings": {
     "ticker": "SPY",
@@ -45,43 +45,43 @@
   "metrics_note": "Daily log returns; Sharpe = annualised mean / annualised std with a 0% risk-free rate.",
   "metrics": {
     "buy_and_hold": {
-      "sharpe": 0.5385688822103283,
-      "ann_vol": 0.18959462929806542,
-      "total_return": 8.32821211964515,
-      "cagr": 0.10734486012971844,
-      "max_drawdown": -0.5518944928496038,
+      "sharpe": 0.5394199352978221,
+      "ann_vol": 0.18956904622991022,
+      "total_return": 8.365959855163565,
+      "cagr": 0.1075207975096828,
+      "max_drawdown": -0.5518944928496037,
       "switches": 0,
       "pct_invested": 1.0
     },
     "strategy_gross": {
-      "sharpe": 0.7504213694516617,
-      "ann_vol": 0.12402789377046697,
+      "sharpe": 0.7502849591119817,
+      "ann_vol": 0.12400544057059248,
       "total_return": 6.655480885165811,
-      "cagr": 0.09739736703586632,
+      "cagr": 0.0973718721217256,
       "max_drawdown": -0.28506978298441843,
       "switches": 52,
-      "pct_invested": 0.8292505897296316
+      "pct_invested": 0.8289497551242517
     },
     "strategy_net": {
-      "sharpe": 0.7408218174419671,
-      "ann_vol": 0.12402981050216282,
+      "sharpe": 0.7406871597262815,
+      "ann_vol": 0.1240073556772782,
       "total_return": 6.458955154712779,
-      "cagr": 0.09609497255430943,
+      "cagr": 0.09606983325476115,
       "max_drawdown": -0.28934758757641177,
       "switches": 52,
-      "pct_invested": 0.8292505897296316
+      "pct_invested": 0.8289497551242517
     }
   },
   "evaluation": {
     "start": "2005-01-26",
-    "end": "2026-12-21",
-    "days": 5511
+    "end": "2026-12-23",
+    "days": 5513
   },
   "nber": {
     "recession_days": 420,
-    "non_recession_days": 5092,
+    "non_recession_days": 5094,
     "pct_recession_days_stressed": 0.7785714285714286,
-    "pct_non_recession_days_stressed": 0.12077769049489395,
+    "pct_non_recession_days_stressed": 0.12112288967412642,
     "per_recession": [
       {
         "recession": "2008-01 to 2009-06",
